@@ -1,0 +1,29 @@
+body{ 
+
+    font-size: 20px;
+    background-image:url(city.jpg);
+background-repeat: no-repeat;
+background-attachment: fixed;
+
+background-size: cover;
+}
+
+h1{
+    text-align: center;
+color: aliceblue;
+
+}
+p{
+   color:#CC6CE7;
+   
+
+
+}
+
+#p1{
+     color:#e4fb13;
+   }
+
+#p2{
+     color:#6ce7ca;
+   }
